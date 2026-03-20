@@ -1,0 +1,46 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "cswitch",
+  "title": "CSwitch",
+  "description": "Manage and switch between multiple OpenAI Codex CLI accounts",
+  "icon": "extension-icon.png",
+  "author": "pratikpakhale",
+  "categories": ["Developer Tools"],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "list-accounts",
+      "title": "CSwitch Accounts",
+      "subtitle": "CSwitch",
+      "description": "View and switch between saved Codex CLI accounts",
+      "mode": "view"
+    },
+    {
+      "name": "import-account",
+      "title": "CSwitch Import",
+      "subtitle": "CSwitch",
+      "description": "Save the currently active Codex CLI account as a profile",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.93.3",
+    "@raycast/utils": "^1.19.1"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "22.13.14",
+    "@types/react": "19.0.12",
+    "eslint": "^9.23.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "prepublishOnly": "echo \"Error: no publish\" && exit 1",
+    "publish": "bunx @raycast/api@latest publish"
+  }
+}
